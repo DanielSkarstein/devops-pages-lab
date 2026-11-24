@@ -4,11 +4,14 @@ DevOps course – NTUST. This page is built with GitHub Pages and updated automa
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 👤 Assigned issue #6 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/issues/6)
-2. Added [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project)
-3. 🎉 Created a new branch main in [DanielSkarstein/devops-otel-lab](https://github.com/DanielSkarstein/devops-otel-lab/tree/main)
-4. 📝 Committed to main in [DanielSkarstein/devops-pages-lab](https://github.com/DanielSkarstein/devops-pages-lab/commit/95d71db4d0126a8caf8577029bfbaaf1306dac05)
-5. 📝 Committed to main in [DanielSkarstein/devops-pages-lab](https://github.com/DanielSkarstein/devops-pages-lab/commit/2c1770d694756b9e305af098df5630261ff9f487)
-6. 📝 Committed to main in [DanielSkarstein/devops-otel-lab](https://github.com/DanielSkarstein/devops-otel-lab/commit/9a35cd699c87c66a63feb458948176962f3f61e8)
-7. 📝 Committed to main in [DanielSkarstein/devops-pages-lab](https://github.com/DanielSkarstein/devops-pages-lab/commit/adf05cb0a8d81a3270d163598caaec3aae686023)
+1. 📝 Committed to main in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/commit/664d527a23b8afa866ae233eb6c85684686ed656)
+2. 🗣 Commented on a review of PR #18 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/pull/18#pullrequestreviewcomment-4676729201)
+3. 🗣 Commented on a review of PR #18 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/pull/18#pullrequestreviewcomment-4676721050)
+4. 🗣 Commented on a review of PR #18 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/pull/18#pullrequestreviewcomment-4676706184)
+5. 🎉 Created a new branch a11y-pass in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/tree/a11y-pass)
+6. 📝 Committed to a11y-pass in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/commit/a5f18c7b40267880497c8913c1403cbe9236d5bb)
+7. 🗣 Commented on a review of PR #15 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/pull/15#pullrequestreviewcomment-4676420233)
+8. 🗣 Commented on a review of PR #15 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/pull/15#pullrequestreviewcomment-4676418644)
+9. 🗣 Commented on a review of PR #15 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/pull/15#pullrequestreviewcomment-4676417187)
+10. ❌ Closed issue #13 in [teresapaa/todolite-devops-project](https://github.com/teresapaa/todolite-devops-project/issues/13)
 <!--END_SECTION:activity-->
